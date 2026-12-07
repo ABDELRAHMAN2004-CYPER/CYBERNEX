@@ -1,0 +1,85 @@
+
+# ==========================================
+# CYBERNEX - Git Ignore
+# ==========================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Application runtime data
+cybernex.db
+*.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports
+reports/*.pdf
+reports/*.csv
+reports/*.json
+
+# Network scan outputs
+scans/*.xml
+scans/*.nmap
+scans/*.gnmap
+
+# Encrypted output files
+encrypted_files/*
+
+# Keep required folders
+!reports/.gitkeep
+!scans/.gitkeep
+!encrypted_files/.gitkeep
+!assets/.gitkeep
+
+# Build artifacts
+build/
+dist/
+installer_output/
+
+# PyInstaller
+*.spec.bak
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Temporary files
+*.tmp
+*.bak
+*.temp
+
+# Test artifacts
+.coverage.*
+junit.xml

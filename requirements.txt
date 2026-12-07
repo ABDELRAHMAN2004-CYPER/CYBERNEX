@@ -1,0 +1,5 @@
+﻿PySide6>=6.7
+PyCryptodome>=3.20
+matplotlib>=3.9
+reportlab>=4.2
+pytest>=8.2
